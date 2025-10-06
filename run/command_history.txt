@@ -1,0 +1,2 @@
+/ride @p mount @e[type=minecraft:ghast,limit=1,sort=nearest]
+/attribute @e[type=minecraft:ghast,limit=1,sort=nearest] minecraft:generic.flying_speed get

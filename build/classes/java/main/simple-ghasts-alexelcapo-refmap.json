@@ -1,0 +1,20 @@
+{
+  "mappings": {
+    "ex/axlbasilio/simpleghasts/mixin/ExampleMixin": {
+      "loadWorld": "Lnet/minecraft/server/MinecraftServer;method_3735()V"
+    },
+    "ex/axlbasilio/simpleghasts/mixin/HappyGhastSpeedMixin": {
+      "tickMovement": "Lnet/minecraft/class_1309;method_6007()V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "ex/axlbasilio/simpleghasts/mixin/ExampleMixin": {
+        "loadWorld": "Lnet/minecraft/server/MinecraftServer;method_3735()V"
+      },
+      "ex/axlbasilio/simpleghasts/mixin/HappyGhastSpeedMixin": {
+        "tickMovement": "Lnet/minecraft/class_1309;method_6007()V"
+      }
+    }
+  }
+}

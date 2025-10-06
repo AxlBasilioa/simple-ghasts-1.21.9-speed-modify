@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "ex.axlbasilio.simpleghasts.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "HappyGhastSpeedMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
